@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulario</title>
+</head>
+<body>
+    <h1>formulario Simples</h1>
+    <p>preencha o formulario</p>
+
+    <form action="" method="post">
+    <p> 
+        <label for="inome"> Name:</label>
+        <input type="text" name="nome" id="inome">
+    </p>
+
+    <p>
+        <label for="iEmail">Email:</label>
+        <input type="email" name="Email" id="iEmail">
+    </p>
+    <p>
+      <label for="isenha">Senha:</label>  
+      <input type="password" name="senha" id="isenha">    
+    </p>
+
+    </form>
+    <hr>
+    <h1>Formulario de cadastro</h1>
+     <form action="" method="post">
+
+    <p>
+        <label for="nome">Nome Completo:</label>
+        <input type="text" name="inome">
+        </p>
+    <p>
+        <label for="iusuário">Nome de Usuário:</label>
+        <input type="text" name="iusuário">
+    </p>
+    <p>
+        <label for="Email">Email:</label>
+        <input type="email" name="email">
+    </p>
+    <p>
+        <label for="Senha">Senha:</label>
+        <input type="password" name="senha1">
+    </p>
+
+    <p>Time:<br>
+      <input type="radio" name="time" id="time">
+      <label for="time" > São Paulo</label>
+
+      <input type="radio" name="itime" id="itime">
+       <label for="itime"> Corinthians</label>
+
+       <input type="radio" name="1time" id="1time">
+       <label for="1time"> Flamengo</label>
+
+        <input type="radio" name="2time" id="2time">
+        <label for="2time">Palmeiras</label>
+    </p> 
+    <p>Interesses:<br>
+        <input type="checkbox" name="tecnologia" id="tecnologia" >
+        <label for="tecnologia"> tecnologia</label>
+
+        <input type="checkbox" name="Esporte" id="Esporte">
+        <label for="Esporte">Esporte</label>
+
+        <input type="checkbox" name="Música" id="Música">
+        <label for="Música">Música</label>
+
+        <p>Cidade<br> 
+            <select name="Cidade" id="Cidade">
+             <option value="SP">São paulo</option>
+             <option value="RJ">Rio de Janeiro</option>
+             <option value="BH">Belo horizonte</option>
+            </select>
+        </p>
+        <p>
+            <label for="mensagem-id"></label><br>
+            <textarea name="mensagem" id="mensagem-id" rows="10" cols="50"></textarea>
+            </p>
+
+          <input type="submit" value="enviar" >
+          <input type="reset" value=" redefinir">
+     </form>
+    <!--(value)-muda o texto que esta dentro  do botão -->
+    <!--(textarea)- area de texto->
+    <!----(option)-opçao que as pessoas podem selecionar--->
+    <!-- (rows)-define um numero de linhas- ->
+     <!--(cols)--define um numero de colunas-->
+     <!--(checkbox)-- botao de opçao-->
+
+
+
+</body>
+</html>
+
+    
